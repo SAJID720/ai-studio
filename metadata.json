@@ -1,0 +1,5 @@
+{
+  "name": "AI Creative Suite",
+  "description": "An all-in-one application for code generation, content writing, image and video creation, and text-to-speech, all powered by the Gemini API.",
+  "requestFramePermissions": []
+}
